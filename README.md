@@ -7,7 +7,7 @@
 | Item | Details |
 |------|---------|
 | Assignment Release | 1 July 2026 |
-| Due Date | **28 September 2026, 23:59 CET** |
+| Due Date | **29 January 2026, 23:59 CET ???** |
 | Repository Visibility | Public |
 | Team Size | 3–4 students |
 | Submission | Prepare a report with the format explained in class and Submit the GitHub repository URL on LEA |
